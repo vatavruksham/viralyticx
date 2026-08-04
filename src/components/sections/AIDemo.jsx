@@ -46,6 +46,16 @@ function buildSchedule(platforms, niche, cadence) {
   const activePlatforms = platformOptions.filter((p) => platforms.includes(p.id));
   const list = activePlatforms.length ? activePlatforms : [platformOptions[0]];
 
+  const angles = [
+    `Tip for ${nicheLabel}`,
+    `Behind the scenes — ${nicheLabel}`,
+    `Trend take: ${nicheLabel}`,
+    `Proof point for ${nicheLabel}`,
+    `Hook post about ${nicheLabel}`,
+    `Community question on ${nicheLabel}`,
+    `CTA drop for ${nicheLabel}`,
+  ];
+
   const totalSlots = Math.min(postsPerWeek, 14);
   const slotsPerDay = Math.max(1, Math.round(totalSlots / 7));
 
@@ -58,6 +68,7 @@ function buildSchedule(platforms, niche, cadence) {
         return {
           platform: platform.label,
           time: times[(dayIndex + i) % times.length],
+          idea: angles[(dayIndex + i) % angles.length],
         };
       }
     );
@@ -268,9 +279,9 @@ export default function AIDemo() {
                                   className="rounded-md bg-primary/10 px-2 py-1 text-[10px] leading-tight text-ink-soft"
                                 >
                                   <span className="block font-semibold text-primary">
-                                    {post.platform}
+                                    {post.platform} · {post.time}
                                   </span>
-                                  {post.time}
+                                  {post.idea}
                                 </div>
                               ))}
                             </div>
