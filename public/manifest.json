@@ -1,0 +1,16 @@
+{
+  "name": "Viralyticx — AI Social Scheduling & Growth Engine",
+  "short_name": "Viralyticx",
+  "description": "Schedule and grow across every social platform with AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#130d0a",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
