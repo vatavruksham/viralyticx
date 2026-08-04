@@ -6,7 +6,6 @@ export default function Logo({ className = '', showText = true }) {
 
   return (
     <Link to="/" className={`flex items-center gap-2.5 ${className}`}>
-      {/* Viralyticx mark: content calendar card + upward growth arrow */}
       <svg
         width="34"
         height="34"
@@ -16,36 +15,18 @@ export default function Logo({ className = '', showText = true }) {
         className="shrink-0"
         aria-hidden="true"
       >
-        <rect x="8" y="16" width="40" height="38" rx="7" fill={`url(#${gradientId})`} />
-        <rect x="8" y="16" width="40" height="10" rx="7" fill="white" opacity="0.22" />
-        <rect x="16" y="10" width="3.4" height="9" rx="1.7" fill="white" opacity="0.85" />
-        <rect x="36.6" y="10" width="3.4" height="9" rx="1.7" fill="white" opacity="0.85" />
-        <rect x="15" y="32" width="6.5" height="6.5" rx="1.6" fill="white" opacity="0.9" />
-        <rect x="24.75" y="32" width="6.5" height="6.5" rx="1.6" fill="white" opacity="0.5" />
-        <rect x="34.5" y="32" width="6.5" height="6.5" rx="1.6" fill="white" opacity="0.5" />
-        <rect x="15" y="42" width="6.5" height="6.5" rx="1.6" fill="white" opacity="0.5" />
-        <rect x="24.75" y="42" width="6.5" height="6.5" rx="1.6" fill="white" opacity="0.9" />
-        <path
-          d="M42 26 L57 11"
-          stroke="white"
-          strokeWidth="4.2"
-          strokeLinecap="round"
-        />
-        <path
-          d="M46 10 L58 10 L58 22"
-          stroke="white"
-          strokeWidth="4.2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          fill="none"
-        />
+        <rect x="8" y="8" width="48" height="48" rx="14" fill={`url(#${gradientId})`}/>
+        <rect x="16" y="36" width="8" height="12" rx="2" fill="#fff" opacity="0.55"/>
+        <rect x="28" y="28" width="8" height="20" rx="2" fill="#fff" opacity="0.8"/>
+        <rect x="40" y="18" width="8" height="30" rx="2" fill="#fff"/>
+
         <defs>
           <linearGradient
             id={gradientId}
             x1="8"
-            y1="10"
-            x2="58"
-            y2="54"
+            y1="8"
+            x2="56"
+            y2="56"
             gradientUnits="userSpaceOnUse"
           >
             <stop stopColor="#f59e0b" />
@@ -55,7 +36,7 @@ export default function Logo({ className = '', showText = true }) {
       </svg>
 
       {showText && (
-        <span className="text-xl font-display font-bold gradient-text tracking-tight">
+        <span className="text-xl font-display font-semibold tracking-tight text-ink">
           Viralyticx
         </span>
       )}
