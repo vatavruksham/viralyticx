@@ -4,8 +4,7 @@ import AnimateOnScroll from '../components/ui/AnimateOnScroll';
 import SectionHeading from '../components/ui/SectionHeading';
 
 export default function About() {
-  useDocumentTitle(
-    'About',
+  useDocumentTitle('About',
     "Learn about Viralyticx's mission to make consistent, data-driven social growth accessible to every creator and brand through AI."
   );
 

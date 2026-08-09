@@ -6,8 +6,7 @@ import Button from '../components/ui/Button';
 import { ArrowRight } from 'lucide-react';
 
 export default function Features() {
-  useDocumentTitle(
-    'Features',
+  useDocumentTitle('Features',
     'Explore Viralyticx AI features — smart scheduling, auto-publish, growth insights, cross-post, content queue, and best-time AI.'
   );
 

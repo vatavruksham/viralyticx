@@ -1,12 +1,12 @@
 import { useEffect } from 'react';
 
-const DEFAULT_TITLE = 'Viralyticx — AI Social Scheduling & Growth Engine';
+const DEFAULT_TITLE = 'Viralyticx - AI Social Scheduling & Growth Engine';
 
 export default function useDocumentTitle(title, description) {
   useEffect(() => {
     const previousTitle = document.title;
 
-    document.title = title ? `${title} | Viralyticx` : DEFAULT_TITLE;
+    document.title = title ? `${title} - Viralyticx` : DEFAULT_TITLE;
 
     let metaDescription = document.querySelector('meta[name="description"]');
     const previousDescription = metaDescription
