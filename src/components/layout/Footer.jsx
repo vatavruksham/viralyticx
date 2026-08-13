@@ -44,10 +44,10 @@ export default function Footer() {
             </p>
             <p className="text-sm text-ink-soft">
               <a
-                href="mailto:support@viralyticx.com"
+                href="mailto:support@viralyticx.co"
                 className="transition-colors duration-300 hover:text-primary"
               >
-                support@viralyticx.com
+                support@viralyticx.co
               </a>
             </p>
           </div>
@@ -111,7 +111,7 @@ export default function Footer() {
 
         <div className="mt-8 border-t border-primary/15 pt-8 text-center">
           <p className="text-sm text-ink-muted">
-            Viralyticx @ 2026 | All rights reserved.
+            © 2026 Viralyticx. All rights reserved.
           </p>
         </div>
       </div>

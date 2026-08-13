@@ -83,10 +83,10 @@ export default function Contact() {
               <span className="text-sm text-ink-soft">
                 Or email us directly at{' '}
                 <a
-                  href="mailto:support@viralyticx.com"
+                  href="mailto:support@viralyticx.co"
                   className="text-primary font-medium hover:underline"
                 >
-                  support@viralyticx.com
+                  support@viralyticx.co
                 </a>
               </span>
             </div>
