@@ -111,7 +111,7 @@ export default function Footer() {
 
         <div className="mt-8 border-t border-primary/15 pt-8 text-center">
           <p className="text-sm text-ink-muted">
-            © 2026 Viralyticx. All rights reserved.
+            Copyright © Viralyticx 2026 All Rights Reserved.
           </p>
         </div>
       </div>
